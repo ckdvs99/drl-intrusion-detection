@@ -40,6 +40,9 @@ Results are reported as TensorBoard curves in the paper and in `figures/`.
   (`figures/epoch_accuracy.png`).
 - Accuracy on `KDDTest+` stays between about 0.78 and 0.80 across the searched
   architectures (`figures/evaluation_accuracy_vs_iterations.png`).
+- In the architecture search, the best of ten AutoKeras trials reached a
+  validation accuracy of 0.996 on data held out from `KDDTrain+`
+  (`paper/final-notebook-export.pdf`).
 
 The gap between the two is the well-known difficulty of NSL-KDD: the test set
 contains attack types that are absent from the training set.
@@ -51,7 +54,7 @@ contains attack types that are absent from the training set.
 | `src/drl_ids.py` | Data loading, preprocessing, both model modes, evaluation and plots |
 | `paper/enhancing-ids-with-deep-reinforcement-learning.pdf` | The project paper |
 | `paper/final-notebook-export.pdf` | Printout of the final notebook run (NAS mode with TensorBoard logging) |
-| `figures/` | TensorBoard training curves, model graph and hyperparameter views |
+| `figures/` | TensorBoard training curves, model graph, weight histograms and the search's hyperparameter view |
 
 ## How to run
 
