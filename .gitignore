@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets (not redistributed)
+*.arff
+*.ARFF
+*.csv
+*.mat
+*.zip
+data/
+datasets/
+
+# Training artefacts
+logs/
+*.keras
+*.h5
+*.tfevents.*
+events.out.tfevents.*
+best_nas_model/
+structured_data_classifier/
+auto_model/
+
+# Credentials
+kaggle.json
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

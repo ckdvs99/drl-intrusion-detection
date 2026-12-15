@@ -1,0 +1,7 @@
+tensorflow>=2.12,<2.16
+autokeras>=1.1,<2
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
